@@ -1,0 +1,15 @@
+packages:
+  "framer-motion": "For premium smooth animations and page transitions"
+  "react-markdown": "To render the AI's markdown response nicely"
+  "remark-gfm": "To support tables and github-flavored markdown in AI responses"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+
+images:
+  - path: "artifacts/screen-qa/public/images/tech-bg.png"
+    description: "Dark, abstract, modern tech background with deep indigo and electric blue neon light streaks, very subtle and minimal"
+    aspect_ratio: "16:9"
+
+notes:
+  - Expects backend to serve SSE at /api/analyze with chunks like `data: {"content": "..."}\n\n` and `data: {"done": true}\n\n`
+  - The base64 image sent to the backend has the `data:image/png;base64,` prefix removed as per instructions
